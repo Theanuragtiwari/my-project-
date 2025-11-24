@@ -1,0 +1,7 @@
+{
+  "Frontend Developer": ["JavaScript", "HTML", "CSS", "React", "TypeScript"],
+  "Backend Developer": ["Node", "Express", "SQL", "MySQL", "Docker"],
+  "Data Analyst": ["SQL", "Python", "Pandas", "Excel", "Tableau"],
+  "Security Engineer": ["Security", "Penetration", "Vulnerability", "XSS", "CSRF", "Encryption"],
+  "DevOps Engineer": ["Docker", "Kubernetes", "CI/CD", "AWS", "Terraform"]
+}

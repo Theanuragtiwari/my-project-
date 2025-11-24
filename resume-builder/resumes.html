@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Saved Resumes — IWP</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-header">
+        <h1>Saved Resumes</h1>
+        <p class="muted">View resumes stored on the server (for coursework testing).</p>
+    </header>
+
+    <section class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+        <div class="muted">Saved resumes on server (for coursework)</div>
+        <div>
+          <button id="refreshList" class="mini">Refresh</button>
+        </div>
+      </div>
+      <div id="list">Loading...</div>
+    </section>
+
+    <section class="card">
+      <h2>Preview</h2>
+      <div id="resume-preview" class="resume"></div>
+      <h3>Raw XML</h3>
+      <pre id="raw-xml" style="white-space:pre-wrap;background:rgba(255,255,255,0.02);padding:8px;border-radius:6px;overflow:auto;max-height:240px"></pre>
+    </section>
+  </div>
+
+  <script src="js/resumes.js"></script>
+</body>
+</html>

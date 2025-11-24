@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Resume Analysis — IWP</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-header">
+      <h1>Resume Analyzer</h1>
+      <p class="muted">Paste resume JSON or analyze a saved resume by ID.</p>
+    </header>
+
+    <section class="card">
+      <label>Resume ID (optional)
+        <input id="resumeId" placeholder="e.g. 1">
+      </label>
+      <label>Or paste resume JSON
+        <textarea id="resumeJson" rows="8" placeholder='{"summary":"...","skills":"JS,React","experience":"..."}'></textarea>
+      </label>
+      <label>Target role (optional)
+        <select id="targetRole"><option value="">(none)</option></select>
+      </label>
+      <div class="actions">
+        <button id="analyzeBtn">Analyze</button>
+        <button id="fetchRolesBtn">Load Roles</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Score</h2>
+      <div id="gauge" style="display:flex;align-items:center;gap:16px"><canvas id="gaugeCanvas" width="160" height="160"></canvas><div id="scoreText" style="font-size:24px"></div></div>
+      <div id="breakdown"></div>
+    </section>
+
+    <section class="card">
+      <h2>Recommendations</h2>
+      <div id="recommendations"></div>
+      <h3>Improvements</h3>
+      <ul id="improvements"></ul>
+    </section>
+  </div>
+
+  <script src="js/analysis.js"></script>
+</body>
+</html>

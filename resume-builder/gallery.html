@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Resume Examples — IWP</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header wrap">
+    <h1>Resume Examples</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="resume-form.html">Build</a>
+      <a href="resume-preview.html">Preview</a>
+      <a href="resumes.html">Saved</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>Example Templates</h2>
+      <p class="muted">Select a template to load a sample resume into the builder.</p>
+      <div class="features">
+        <div class="feature-card"><h4>Frontend (Modern)</h4><p class="muted">React-focused, concise bullets, highlights performance.</p><button class="mini" onclick="loadSample('frontend')">Load</button></div>
+        <div class="feature-card"><h4>Backend (API)</h4><p class="muted">APIs, SQL, and system design bullets.</p><button class="mini" onclick="loadSample('backend')">Load</button></div>
+        <div class="feature-card"><h4>Security</h4><p class="muted">Pentest-focused examples and clear metrics.</p><button class="mini" onclick="loadSample('security')">Load</button></div>
+        <div class="feature-card"><h4>Data Analyst</h4><p class="muted">Data, Python and visualization sample.</p><button class="mini" onclick="loadSample('data')">Load</button></div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    function loadSample(role){
+      // Redirect to the form and set a query param so resume-form can auto-generate (or prefill sampleRole)
+      const url = new URL(window.location.origin + '/IWP/resume-builder/resume-form.html');
+      url.searchParams.set('sample', role);
+      window.location.href = url.toString();
+    }
+  </script>
+</body>
+</html>

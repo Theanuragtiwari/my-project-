@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Resume Preview — IWP</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header wrap">
+    <h1>Resume Preview</h1>
+    <nav>
+      <a href="index.html" data-icon="🏠">Home</a>
+      <a href="resume-form.html" data-icon="✍️">Build</a>
+      <a href="resume-preview.html" data-icon="👁️">Preview</a>
+      <a href="resumes.html" data-icon="📁">Saved</a>
+      <a href="analysis.html" data-icon="📊">Analyze</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>Preview</h2>
+      <div id="resume-preview" class="resume"></div>
+      <div style="margin-top:12px">
+        <button id="refreshBtn">Refresh from local</button>
+        <button id="fetchServerBtn">Load from server by ID</button>
+        <input id="fetchId" placeholder="resume id" style="margin-left:8px;width:120px">
+      </div>
+    </section>
+  </main>
+
+  <script src="js/preview.js"></script>
+</body>
+</html>
