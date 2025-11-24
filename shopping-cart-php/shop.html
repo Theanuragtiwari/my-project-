@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Shop (Static)</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .products{display:flex;flex-wrap:wrap;gap:16px}
+    .product{border:1px solid #eee;padding:12px;border-radius:8px;width:220px;background:#fff}
+    .price{color:#0a58ca;font-weight:600}
+    .desc{color:#666;font-size:14px}
+    .footer-links{margin-top:12px}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Static Shop</h1>
+    <nav><a href="index.php">PHP Shop</a> | <a href="cart.php">Cart</a></nav>
+  </header>
+
+  <main class="wrap">
+    <section class="catalog">
+      <h2>Products (static)</h2>
+      <div class="products">
+        <div class="product">
+          <h3>Classic T-Shirt</h3>
+          <p class="price">$19.99</p>
+          <p class="desc">Comfortable cotton t-shirt.</p>
+          <form method="post" action="add.php">
+            <input type="hidden" name="id" value="P1001">
+            <input type="hidden" name="name" value="Classic T-Shirt">
+            <input type="hidden" name="price" value="19.99">
+            Qty <input type="number" name="qty" value="1" min="1" style="width:64px">
+            <div class="footer-links"><button class="btn" type="submit">Add to cart</button></div>
+          </form>
+        </div>
+
+        <div class="product">
+          <h3>Stylish Jeans</h3>
+          <p class="price">$49.95</p>
+          <p class="desc">Slim-fit denim jeans.</p>
+          <form method="post" action="add.php">
+            <input type="hidden" name="id" value="P1002">
+            <input type="hidden" name="name" value="Stylish Jeans">
+            <input type="hidden" name="price" value="49.95">
+            Qty <input type="number" name="qty" value="1" min="1" style="width:64px">
+            <div class="footer-links"><button class="btn" type="submit">Add to cart</button></div>
+          </form>
+        </div>
+
+        <div class="product">
+          <h3>Sneakers</h3>
+          <p class="price">$79.00</p>
+          <p class="desc">Everyday casual sneakers.</p>
+          <form method="post" action="add.php">
+            <input type="hidden" name="id" value="P1003">
+            <input type="hidden" name="name" value="Sneakers">
+            <input type="hidden" name="price" value="79.00">
+            Qty <input type="number" name="qty" value="1" min="1" style="width:64px">
+            <div class="footer-links"><button class="btn" type="submit">Add to cart</button></div>
+          </form>
+        </div>
+
+        <div class="product">
+          <h3>Baseball Cap</h3>
+          <p class="price">$12.50</p>
+          <p class="desc">Adjustable cap, one size.</p>
+          <form method="post" action="add.php">
+            <input type="hidden" name="id" value="P1004">
+            <input type="hidden" name="name" value="Baseball Cap">
+            <input type="hidden" name="price" value="12.50">
+            Qty <input type="number" name="qty" value="1" min="1" style="width:64px">
+            <div class="footer-links"><button class="btn" type="submit">Add to cart</button></div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">This is a static HTML product listing; forms post to the PHP handlers.</footer>
+</body>
+</html>
